@@ -1,0 +1,21 @@
+{
+  "_about": "Style B (clean gameplay showcase), 30 s. Timeline measured from a top simulator's game-page video: cuts every 1.3-2.5 s, a caption on 4 of the 10 shots, a silent reward shot, a blurred end card. Replace captions and shots with your game's. Frames at 30 fps.",
+  "style": "clean",
+  "frames": 900,
+  "src_size": [1296, 752],
+  "saturation": 1.08,
+  "beat": {"start_frame": 0, "bpm": 112},
+  "fade_in": 0,
+  "fade_out": 0,
+  "capture": {"speed": 0.3, "segments": [["s0", -0.3, 0.0], ["s1", 6.9, 7.2], ["s2", 13.9, 14.2], ["s3", 20.9, 21.2], ["s4", 26.9, 27.2]]},
+  "shots_note": "0-69 the problem (no caption) | 69-153 core action x2 | 153-264 first upgrade x2 | 264-504 tool montage x4, no caption | 504-666 reward: walk, deliver, big +$ and coins to the money pill | 666-717 rare thing | 717-756 new area reveal | 756-834 best item | 834-900 end card",
+  "heads": [
+    [69, 153, "CLEAN THE HOUSE", "WHITE", []],
+    [153, 264, "UNLOCK BIGGER TOOLS", "WHITE", []],
+    [666, 717, "CATCH RARE BUGS", "WHITE", []],
+    [756, 834, "GO FOR GOLD", "WHITE", []]
+  ],
+  "money": {"hud": [576, 666], "steps": [[576, 5200], [600, 6364]]},
+  "endcard": {"start": 834, "title": "Your Game", "sub": "Play free on Roblox", "fade": 12, "blur": 12, "dim": 70},
+  "audio": {"intro_until": 69, "end_chord": 834, "cuts": [], "sfx": [[586, "coins", 0.6], [600, "chaching", 0.5]]}
+}
