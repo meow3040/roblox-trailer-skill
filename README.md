@@ -42,3 +42,7 @@ Ask Claude Code for a trailer for the game open in Studio, for example: "make a 
 | `assets/example_trailer.json` | a Style A timeline (42 s) |
 | `assets/example_clean_trailer.json` | a Style B timeline (30 s) |
 | `references/pitfalls.md` | problems already met, each with its fix |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
